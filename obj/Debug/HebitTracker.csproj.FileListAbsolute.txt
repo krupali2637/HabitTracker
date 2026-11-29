@@ -1,0 +1,6 @@
+C:\.net\HebitTracker\bin\HabitTracker.dll
+C:\.net\HebitTracker\bin\HabitTracker.pdb
+C:\.net\HebitTracker\obj\Debug\HebitTracker.csproj.AssemblyReference.cache
+C:\.net\HebitTracker\obj\Debug\HebitTracker.csproj.CoreCompileInputs.cache
+C:\.net\HebitTracker\obj\Debug\HabitTracker.dll
+C:\.net\HebitTracker\obj\Debug\HabitTracker.pdb
